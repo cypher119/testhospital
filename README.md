@@ -12,7 +12,7 @@
 ---
 
 ## 📑 Table of Contents
-- [📌 Project Overview](#-project-overview)
+- [📌 Project Overview](#-project-overvie
 - [🎯 Objectives](#-objectives)
 - [📂 Project Structure](#-project-structure)
 - [🛠️ Tools & Technologies](#️-tools--technologies)
